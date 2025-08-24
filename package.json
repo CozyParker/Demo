@@ -1,0 +1,11 @@
+{
+  "name": "roognis-site",
+  "version": "1.0.0",
+  "description": "Static website for Roognis",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "Roognis",
+  "license": "MIT"
+}

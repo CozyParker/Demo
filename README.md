@@ -19,6 +19,10 @@
 
 All assets must stay text-only. Do not add images, fonts, or other binary files.
 
+## Tests
+- Ensure Node.js is installed.
+- Run `npm test` to verify basic HTML presence.
+
 ## Deploy on GitHub Pages
 1. Commit and push to a GitHub repository.
 2. In repository settings, enable GitHub Pages with the root folder.
