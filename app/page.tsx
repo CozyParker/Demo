@@ -1,21 +1,21 @@
-import Hero from '../components/Hero';
-import Section from '../components/Section';
-import Card from '../components/Card';
-import CTA from '../components/CTA';
-import GradientText from '../components/GradientText';
-import Script from 'next/script';
+import Hero from "../components/Hero";
+import Section from "../components/Section";
+import Card from "../components/Card";
+import CTA from "../components/CTA";
+import GradientText from "../components/GradientText";
+import Script from "next/script";
 
 export const metadata = {
-  title: 'Home',
+  title: "Home",
 };
 
 export default function Home() {
   const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'Organization',
-    name: 'Roognis',
-    url: 'https://roognis.netlify.app',
-    sameAs: ['https://www.linkedin.com/company/roognis'],
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    name: "Roognis",
+    url: "https://roognis.netlify.app",
+    sameAs: ["https://www.linkedin.com/company/roognis"],
   };
 
   return (
@@ -71,11 +71,17 @@ export default function Home() {
           ))}
         </div>
       </Section>
-      <Section title="From LinkedIn to Launch">
+      <Section title="Empowering Startups with AI-Driven Knowledge">
         <p className="max-w-3xl text-neutral-300">
-          Roognis begins as a LinkedIn-led knowledge community—book reviews
-          and insight posts—then evolves into a platform that helps 100
-          startups in five years.
+          We build knowledge around AI because it transforms how startup
+          ecosystems are born and scaled. By combining entrepreneurial vision
+          with AI-powered insights, founders and intrapreneurs can move beyond
+          guesswork into structured, data-informed decision-making. Knowledge in
+          AI enables us to design smarter business models, predict market
+          trends, optimize resource allocation, and foster collaborations that
+          are sustainable. In a world where speed and precision define success,
+          AI becomes the foundation of an ecosystem where ideas don’t just
+          survive—they thrive.
         </p>
       </Section>
       <Section>
