@@ -71,17 +71,16 @@ export default function Home() {
           ))}
         </div>
       </Section>
-      <Section title="Empowering Startups with AI-Driven Knowledge">
+      <Section title="What We Believe">
         <p className="max-w-3xl text-neutral-300">
-          We build knowledge around AI because it transforms how startup
-          ecosystems are born and scaled. By combining entrepreneurial vision
-          with AI-powered insights, founders and intrapreneurs can move beyond
-          guesswork into structured, data-informed decision-making. Knowledge in
-          AI enables us to design smarter business models, predict market
-          trends, optimize resource allocation, and foster collaborations that
-          are sustainable. In a world where speed and precision define success,
-          AI becomes the foundation of an ecosystem where ideas don’t just
-          survive—they thrive.
+          We believe that building knowledge around AI is not just about
+          technology—it’s about enabling people. Startups succeed when
+          creativity meets execution, and AI gives that meeting point structure
+          and scalability. By weaving AI into the startup ecosystem, we create a
+          culture where entrepreneurs and intrapreneurs learn continuously,
+          adapt faster, and make decisions with clarity. Our belief is simple:
+          when knowledge is shared, powered by AI, and guided by human purpose,
+          businesses evolve from isolated ideas into impactful ecosystems.
         </p>
       </Section>
       <Section>
